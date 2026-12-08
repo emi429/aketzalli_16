@@ -1,0 +1,16 @@
+.padre {
+    position: relative;
+    border: 3px solid yellow;/*border de 3 pixeles de ancho y solido*/
+    width: 400px; /* ancho */
+    height: 400px; /*alto*/
+    background-color: orange;/*color de fondo*/
+}
+
+.hijo{
+    position: absolute;
+    border: 3px solid red;/*border de color rojo y 3 pixeles*/
+    width: 200px;/*ancho*/
+    height: 100px;/*largo*/
+    top: 20px;/*desplaza un elemento hacia abajo dede su borde superior de referencia*/
+    left: 20px;/*izquierda*/
+}

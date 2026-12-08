@@ -1,0 +1,258 @@
+.tablero {
+    position: relative;
+    border: 3px solid rgb(0, 0, 0);/*border de 3 pixeles de ancho y solido*/
+    width: 640px; /* ancho */
+    height: 640px; /*alto*/
+    background-color: rgb(0, 0, 0);/*color de fondo*/
+}
+.t1{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    background-color: white;
+
+}
+.t2{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    left: 160px;
+    background-color: white;
+}
+.t3{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    left: 320px;
+    background-color: white;
+}
+.t4{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    left: 480px;
+    background-color: white;
+}
+.t5{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 80px;
+    background-color: white;
+}
+.t6{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 240px;
+    background-color: white;
+}
+.t7{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 400px;
+    background-color: white;
+}
+.t8{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 560px;
+    background-color: white;
+}
+.t9{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    background-color: white;
+
+}
+.t10{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 160px;
+    background-color: white;
+}
+.t11{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 320px;
+    background-color: white;
+}
+.t12{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 480px;
+    background-color: white;
+}
+.t13{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 80px;
+    background-color: white;
+}
+.t14{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 240px;
+    background-color: white;
+}
+.t15{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 400px;
+    background-color: white;
+}
+.t16{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 560px;
+    background-color: white;
+}
+.t17{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    background-color: white;
+
+}
+.t18{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 160px;
+    background-color: white;
+}
+.t19{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 320px;
+    background-color: white;
+}
+.t20{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 480px;
+    background-color: white;
+}
+.t21{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 80px;
+    background-color: white;
+}
+.t22{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 240px;
+    background-color: white;
+}
+.t23{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 400px;
+    background-color: white;
+}
+.t24{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 560px;
+    background-color: white;
+}
+.t25{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    background-color: white;
+
+}
+.t26{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 160px;
+    background-color: white;
+}
+.t27{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 320px;
+    background-color: white;
+}
+.t28{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 480px;
+    background-color: white;
+}.t29{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 80px;
+    background-color: white;
+}
+.t30{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 240px;
+    background-color: white;
+}
+.t31{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 400px;
+    background-color: white;
+}
+.t32{
+    position:absolute;
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 560px;
+    background-color: white;
+}
